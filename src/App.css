@@ -1,0 +1,109 @@
+/* App.css */
+
+/* Full-screen black background for the interface */
+.fps-root {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  border: 6px solid #ffffff;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+/* Styling for text panels */
+.fps-panel {
+  position: absolute;
+  background: #000;
+  border: 4px solid #ffffff;
+  border-radius: 0;
+  padding: 20px;
+  color: #fff;
+  overflow: hidden;
+  transform-origin: center;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.fps-panel-latest {
+  transform: scale(1);
+  opacity: 1;
+}
+
+.fps-panel-background {
+  transform: scale(0.7);
+  opacity: 0.55;
+}
+
+.fps-panel-enter-left {
+  animation: slide-in-left 0.45s ease forwards;
+}
+
+.fps-panel-enter-right {
+  animation: slide-in-right 0.45s ease forwards;
+}
+
+.fps-panel-enter-top {
+  animation: slide-in-top 0.45s ease forwards;
+}
+
+.fps-panel-enter-bottom {
+  animation: slide-in-bottom 0.25s ease forwards;
+}
+
+@keyframes slide-in-left {
+  from {
+    transform: translateX(-40%) scale(1.1);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes slide-in-right {
+  from {
+    transform: translateX(40%) scale(1.1);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes slide-in-top {
+  from {
+    transform: translateY(-40%) scale(1.1);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes slide-in-bottom {
+  from {
+    transform: translateY(40%) scale(1.1);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+/* Adjust layout for images and content */
+.fps-panel img {
+  max-width: 100%;
+  border-radius: 0;
+}
+
+.fps-content {
+  font-size: 1.3em;
+  line-height: 1.5;
+  word-wrap: break-word;
+  max-height: 100%;
+  overflow-y: auto;
+}
